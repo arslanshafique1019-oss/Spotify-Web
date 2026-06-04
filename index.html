@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify -Web Player: Music for everyone</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/index.css">
+  <link rel="stylesheet" href="/utility.css">
+</head>
+
+<body>
+
+  <div class="container flex bg-black">
+    <div class="left ">
+      <div class="close"><i class="fa-solid fa-xmark"></i></div>
+      <div class="home bg-gray rounded m-1 p-1">
+        <div class="logo"><i class="fa-brands fa-spotify" alt="Spotify"></i><span>Spotify</span></div>
+        <ul>
+          <li><i class="fa-solid fa-house" alt="home"></i>Home</li>
+          <li><i class="fa-solid fa-magnifying-glass" alt="search"></i>Search</li>
+        </ul>
+      </div>
+
+      <div class="library bg-gray rounded m-1 p-1">
+        <div class="heading">
+          <i class="fa-solid fa-book"></i>
+          <h2>Your library</h2>
+        </div>
+
+        <div class="songListContainer">
+          <div class="songList">
+            <ul>
+              <!-- <li>
+                <img class="image" src="/music.jpg" alt="Song Cover">
+                <div class="info">
+                  <div>name</div>
+                  <div class="art">artist</div>
+                </div>
+                <div class="playNow">
+                  play Now
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </li> -->
+              <!-- Add more <li> items here -->
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="footer">
+          <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+          <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+          <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a></div>
+          <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+          <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+          <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="right bg-gray">
+      <div class="header">
+        <div class="nav">
+          <div class="flex">
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-less-than"></i>
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+
+        <div class="button">
+          <button class="sign-btn">Sign up</button>
+          <button class="log-btn">Log in</button>
+        </div>
+      </div>
+
+      <div class="spotify-playlist">
+        <h1>Spotify PlayList</h1>
+
+        <div class="card-container">
+
+          
+        </div>
+
+        <div class="playbar">
+          <div class="seekbar">
+            <div class="circle"></div>
+          </div>
+
+          <div class="songinfo"></div>
+
+          <div class="songbuttons">
+            <i id="previous" class="fa-solid fa-backward-step"></i>
+            <button id="play-p" class="play-btn"><i class="fa-solid fa-play"></i></button>
+            <i id="next" class="fa-solid fa-forward-step"></i>
+          </div>
+
+          <div class="timevol"></div>
+          <div class="bar">
+            <div class="songtime"><span class="current-time"></span></div>
+            <div class="volume">
+              <i class="fa-solid fa-volume-high"></i>
+              <div class="range">
+                <input type="range" name="volume" id="R-range">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <script src="/index.js"></script>
+</body>
+
+</html>
